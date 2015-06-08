@@ -1,6 +1,6 @@
 fetchSynbioData_v3.pl fetches raw data for synbiomine.org from
 * EBI 
-  * Map of taxon IDs to gene ontology annotations (ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/proteomes/proteome2taxid).
+  * Map of taxon IDs to GO annotations (ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/proteomes/proteome2taxid).
     * Format is \<organism-name>\t\<taxon-id>\t\<go-annotation-filename>
   * GO annotation files for selected species (ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/proteomes).
   * UniProt
