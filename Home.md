@@ -9,4 +9,5 @@ fetchSynbioData_v3.pl fetches raw data for synbiomine.org from
     * UniProt keyword list (ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/complete/docs/keywlist.tar.gz)
 * NCBI
   * Assembly summary information (ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
+  * Selected species assembly reports, FASTA and GFF files (ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/).
 * KEGG
