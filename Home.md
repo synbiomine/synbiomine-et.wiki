@@ -3,7 +3,7 @@ fetchSynbioData_v3.pl fetches raw data for synbiomine.org from
   * Map of taxon IDs to gene ontology annotations (ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/proteomes/proteome2taxid).
     * Format is \<organism-name>\t\<taxon-id>\t\<go-annotation-filename>
   * UniProt
-    * Additional sequences (ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
+    * Additional sequences to the UniProt data set that represent all annotated splice variants (ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
 * NCBI
   * Assembly summary information (ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
 * KEGG
