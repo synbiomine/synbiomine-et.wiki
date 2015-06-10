@@ -9,7 +9,8 @@ fetchSynbioData_v3.pl fetches raw data from these sources
 Data is fetched and processed in this order
 
 * Map of taxon IDs to GO annotations from EBI (GO/goa/proteomes/proteome2taxid).
-  * Format is \<organism-name>\t\<taxon-id>\t\<go-annotation-filename>
+  * Format is \<taxon-name>\t\<taxon-id>\t\<go-annotation-filename>
+  * Select taxon names containing words "Bacillus", "Escherichia" and "Geobacillus".
 * GO annotation files for selected species (GO/goa/proteomes).
 * UniProt
   * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
