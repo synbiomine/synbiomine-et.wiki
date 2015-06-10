@@ -14,6 +14,7 @@ Data is fetched and processed in this order
 * Assembly summary information from NCBI (ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
   * Format is ...\<tax-id>\t\<species-tax-id>\t\<organism-name>...\<assembly-level>...
   * Select entries where organism names match "Bacillus", "Escherichia" and "Geobacillus".
+  * Construct information later used for downloading individual organism files.
 * GO annotation files for selected species (GO/goa/proteomes).
 * UniProt
   * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
