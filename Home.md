@@ -3,6 +3,7 @@ fetchSynbioData_v3.pl fetches raw data from these sources
 * EBI 
   * FTP base is ftp://ftp.ebi.ac.uk/pub/databases/
 * KEGG
+  * Webservice URL is http://www.genome.jp/dbget-bin/www_bfind_sub
 * NCBI
   * FTP base is ftp://ftp.ncbi.nlm.nih.gov/genomes/
 
