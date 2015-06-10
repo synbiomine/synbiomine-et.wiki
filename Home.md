@@ -1,13 +1,20 @@
-fetchSynbioData_v3.pl fetches raw data for synbiomine.org from
+fetchSynbioData_v3.pl fetches raw data from these sources
+
 * EBI 
   * FTP base is ftp://ftp.ebi.ac.uk/pub/databases/
-  * Map of taxon IDs to GO annotations (GO/goa/proteomes/proteome2taxid).
-    * Format is \<organism-name>\t\<taxon-id>\t\<go-annotation-filename>
-  * GO annotation files for selected species (GO/goa/proteomes).
-  * UniProt
-    * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
-    * Schema definition for UniProt XML (uniprot/current_release/knowledgebase/complete/uniprot.xsd)
-    * UniProt keyword list (uniprot/current_release/knowledgebase/complete/docs/keywlist.tar.gz)
+* KEGG
+* NCBI
+  * FTP base is ftp://ftp.ncbi.nlm.nih.gov/genomes/
+
+Data is fetched and processed in this order
+
+* Map of taxon IDs to GO annotations from EBI (GO/goa/proteomes/proteome2taxid).
+  * Format is \<organism-name>\t\<taxon-id>\t\<go-annotation-filename>
+* GO annotation files for selected species (GO/goa/proteomes).
+* UniProt
+  * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
+  * Schema definition for UniProt XML (uniprot/current_release/knowledgebase/complete/uniprot.xsd)
+  * UniProt keyword list (uniprot/current_release/knowledgebase/complete/docs/keywlist.tar.gz)
 * NCBI
   * FTP base is ftp://ftp.ncbi.nlm.nih.gov/genomes/
   * Assembly summary information (ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
