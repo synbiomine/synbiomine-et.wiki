@@ -10,7 +10,7 @@ Data is fetched and processed in this order
 
 * Map of taxon IDs to GO annotations from EBI (GO/goa/proteomes/proteome2taxid).
   * Format is \<taxon-name>\t\<taxon-id>\t\<go-annotation-filename>
-  * Select species names containing words "Bacillus", "Escherichia" and "Geobacillus".
+  * Select organism names containing words "Bacillus", "Escherichia" and "Geobacillus".
 * Assembly summary information from NCBI (ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
 * GO annotation files for selected species (GO/goa/proteomes).
   * Format is ...\<tax-id>\t\<species-tax-id>\t\<organism-name>...\<assembly-level>...
