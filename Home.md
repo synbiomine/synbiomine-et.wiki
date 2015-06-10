@@ -15,11 +15,11 @@ Data is fetched and processed in this order
   * Format is ...\<tax-id>\t\<species-tax-id>\t\<organism-name>...\<assembly-level>...
   * Select entries where organism names match "Bacillus", "Escherichia" and "Geobacillus".
   * Construct information later used for downloading individual organism files.
-* GO annotation files for selected species (GO/goa/proteomes).
 * UniProt
   * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
   * Schema definition for UniProt XML (uniprot/current_release/knowledgebase/complete/uniprot.xsd)
   * UniProt keyword list (uniprot/current_release/knowledgebase/complete/docs/keywlist.tar.gz)
+* GO annotation files for selected species (GO/goa/proteomes).
 * NCBI
   * Selected species assembly reports, FASTA and GFF files (refseq/bacteria/).
 * KEGG
