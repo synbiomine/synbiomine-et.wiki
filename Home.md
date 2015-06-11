@@ -8,4 +8,4 @@ This repository contains scripts used by synbiomine.org to download data from va
 * geo_expression_2itemsXML.pl - Converts data from expression_GEO.pl into InterMine items XML loading form.
 * [[nicolasExpr_toItemsXML.pl]] - Converts data on promoter sequences, operons and transcription factors from Table S4 in the Nicolas et al. (2012) publication to items XML.
 * [[dbtbs2itemsXML.pl]] - Transforms privately provided dbtbs.xml file from dbtbs.hgc.jp into InterMine items XML.
-* [[path2model_itemsXML.pl]] - Transforms whole genome analysis files from the Path2Models project into InterMine XML.
+* [[path2model_itemsXML.pl]] - Transforms whole genome analysis files from the Path2Models project into InterMine items XML.
