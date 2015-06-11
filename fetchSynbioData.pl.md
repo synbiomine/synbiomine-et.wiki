@@ -1,4 +1,4 @@
-fetchSynbioData_v3.pl fetches raw data from these sources
+# Sources
 
 * EBI 
   * FTP base is ftp://ftp.ebi.ac.uk/pub/databases/
@@ -10,7 +10,7 @@ fetchSynbioData_v3.pl fetches raw data from these sources
 * UniProt
   * Data retrieval URL is http://www.uniprot.org/uniprot
 
-Data is fetched and processed in this order
+# Actions
 
 * Assembly summary information from NCBI (ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
   * Format is ...\<tax-id>\t\<species-tax-id>\t\<organism-name>...\<assembly-level>...
@@ -32,7 +32,7 @@ Data is fetched and processed in this order
   * Swiss-Prot entries for selected organisms.
   * TrEMBL entries for selected organisms.
 
-Output is
+# Outputs
 
 * genbank/
   * NCBI assembly reports (*_assembly_report.txt), FASTA (*.fna) and GFF (*.gff) files
