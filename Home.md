@@ -42,3 +42,7 @@ Output is
   * kegg_org.txt and kegg_taxa.txt relating taxon IDs to KEGG organism names for InterMine loading.
 * taxons/
   * taxons_<date>.txt taxon ID space separated summary file for InterMine loading.
+* uniprot/
+  * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot_sprot_varsplic.fasta).
+  * Schema definition for UniProt XML (uniprot.xsd).
+  * UniProt keyword list (keywlist.xml).
