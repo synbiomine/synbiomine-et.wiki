@@ -3,10 +3,12 @@ fetchSynbioData_v3.pl fetches raw data from these sources
 * EBI 
   * FTP base is ftp://ftp.ebi.ac.uk/pub/databases/
 * KEGG
-  * Search URL is http://www.genome.jp/dbget-bin/www_bfind_sub
-    * Results are HTML-formatted.  Really want to use a proper data webservice URL.
+  * Data retrieval URL is http://www.genome.jp/dbget-bin/www_bfind_sub
+    * This is an URL that returns human readable results.  Really want to use a proper data webservice URL.
 * NCBI
   * FTP base is ftp://ftp.ncbi.nlm.nih.gov/genomes/
+* UniProt
+  * Data retrieval URL is http://www.uniprot.org/uniprot
 
 Data is fetched and processed in this order
 
