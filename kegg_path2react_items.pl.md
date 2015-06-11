@@ -1,4 +1,4 @@
-# Prereq
+# Prereqs
 
 * Need to have following Perl modules installed
   * XML::Parser
