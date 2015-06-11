@@ -28,3 +28,6 @@ Data is fetched and processed in this order
   * Selected species assembly reports, FASTA and GFF files (refseq/bacteria/).
 * KEGG
   * Organism codes to construct input files used by InterMine.
+* UniProt
+  * Swiss-Prot entries for selected organisms.
+  * TrEMBL entries for selected organisms.
