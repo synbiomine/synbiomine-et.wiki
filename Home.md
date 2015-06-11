@@ -6,3 +6,4 @@ This repository contains scripts used by synbiomine.org to download data from va
 * [[kegg_path2react_items.pl]] - Creates InterMine XML to represent generic mappings of reactions to all pathways.
 * [[expression_GEO.pl]] - Processes Gene Expression Omnibus (GEO) series data into a form digestible by geo_expression_2itemsXML.pl.  At this point, whole-genome analysis sets of Bacillus subtilis subsp. 168 (Nicolas et al. (2012), PMID: 22383849) and E Coli K-12 (Faith et al. (2007), PMID: 17214507).
 * geo_expression_2itemsXML.pl - Converts data from expression_GEO.pl into InterMine items XML loading form.
+* [[nicolasExpr_toItemsXML.pl]] - Converts data on promoter sequences, operons and transcription factors from Table S4 in the Nicolas et al. (2012) publication to items XML.
