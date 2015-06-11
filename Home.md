@@ -20,7 +20,7 @@ Data is fetched and processed in this order
   * Format is \<taxon-name>\t\<taxon-id>\t\<go-annotation-filename>
   * Select entries where organism names match "Bacillus", "Escherichia" and "Geobacillus".
 * GO annotation files from the EBI (GO/goa/proteomes) for organisms that we have selected and where the GO annotation exists.
-* UniProt
+* UniProt summary files from EBI
   * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz)
   * Schema definition for UniProt XML (uniprot/current_release/knowledgebase/complete/uniprot.xsd)
   * UniProt keyword list (uniprot/current_release/knowledgebase/complete/docs/keywlist.tar.gz)
