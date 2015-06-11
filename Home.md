@@ -40,3 +40,5 @@ Output is
   * GO annotation files (*.goa).
 * kegg/
   * kegg_org.txt and kegg_taxa.txt relating taxon IDs to KEGG organism names for InterMine loading.
+* taxons/
+  * taxons_<date>.txt taxon ID space separated summary file for InterMine loading.
