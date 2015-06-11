@@ -3,3 +3,4 @@ This repository contains scripts used by synbiomine.org to download data from va
 * [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
 * writeSynbioMineProjectXML.pl - creates InterMine project XML entries from downloaded Genbank data.
 * [[kegg_org_pathway_doc.pl]] - Creates tab delimited <kegg-org-id>_gene_map.tab files
+* [[kegg_path2react_items.pl]] - Creates InterMine XML to represent generic mappings of reactions to all pathways.
