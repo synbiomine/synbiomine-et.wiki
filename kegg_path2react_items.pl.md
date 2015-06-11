@@ -1,3 +1,11 @@
+# Prereq
+
+* Need to have following Perl modules installed
+  * XML::Parser
+  * XML::LibXML
+  * InterMine::Model
+  * InterMine::Item
+
 # Sources
 
 * KEGG
