@@ -1,6 +1,6 @@
 # Prereqs
 
-* Need to have following Perl modules installed
+* Requires
   * XML::Parser
   * XML::LibXML
   * InterMine::Model
