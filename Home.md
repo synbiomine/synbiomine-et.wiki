@@ -25,3 +25,4 @@ Data is fetched and processed in this order
 * NCBI
   * Selected species assembly reports, FASTA and GFF files (refseq/bacteria/).
 * KEGG
+  * Organism codes to construct input files used by InterMine.
