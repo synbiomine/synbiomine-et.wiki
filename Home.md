@@ -46,3 +46,5 @@ Output is
   * Additional sequences to the UniProt data set that represent all annotated splice variants (uniprot_sprot_varsplic.fasta).
   * Schema definition for UniProt XML (uniprot.xsd).
   * UniProt keyword list (keywlist.xml).
+  * Swiss-Prot organism protein information where available (<taxon-id>_uniprot_sprot.xml).
+  * TrEMBL organism protein information where available (<taxon-id>_uniprot_trembl.xml).
