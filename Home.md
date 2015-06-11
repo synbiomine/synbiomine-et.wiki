@@ -31,3 +31,12 @@ Data is fetched and processed in this order
 * UniProt
   * Swiss-Prot entries for selected organisms.
   * TrEMBL entries for selected organisms.
+
+Output is
+
+* genbank/
+  * NCBI assembly reports (*_assembly_report.txt), FASTA (*.fna) and GFF (*.gff) files
+* go-annotation/
+  * GO annotation files (*.goa).
+* kegg/
+  * kegg_org.txt and kegg_taxa.txt relating taxon IDs to KEGG organism names for InterMine loading.
