@@ -35,7 +35,7 @@
 # Outputs
 
 * genbank/
-  * NCBI assembly directories with <assembly-id>_<assembly_name> format containing assembly report (*_assembly_report.txt), FASTA (*.fna) and GFF (*.gff) files
+  * NCBI assembly directories with \<assembly-id>_\<assembly_name> format containing assembly report (*_assembly_report.txt), FASTA (*.fna) and GFF (*.gff) files
 * go-annotation/
   * GO annotation files (*.goa).
 * kegg/
