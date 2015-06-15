@@ -35,8 +35,10 @@
 # Outputs
 
 * genbank/
+  * Assembly summary file (assembly_summary_refseq.txt).  Used to select organisms.
   * NCBI assembly directories with \<assembly-id>_\<assembly_name> format containing assembly report (*_assembly_report.txt), FASTA (*.fna) and GFF (*.gff) files
 * go-annotation/
+  * Map of NCBI taxon IDs to GO annotation filenames (proteome2taxid).
   * GO annotation files (*.goa).
 * kegg/
   * kegg_org.txt and kegg_taxa.txt relating taxon IDs to KEGG organism names for InterMine loading.
