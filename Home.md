@@ -1,4 +1,4 @@
-This repository contains scripts used by synbiomine.org to download data from various sources and transform this to a format that can be directly loaded by InterMine.  The scripts are as follows
+This repository contains scripts used by synbiomine.org to download data from various genetic databases.  Some of this is loaded by existing InterMine data transformers.  Other data is transformed by further scripts into an item XML format that can be directly loaded into InterMine.  The scripts are as follows
 
 * [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
 * writeSynbioMineProjectXML.pl - creates InterMine project XML entries from downloaded Genbank data.
