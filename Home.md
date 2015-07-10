@@ -1,5 +1,6 @@
 This repository contains scripts used by synbiomine.org to download data from various genetic databases.  Some of this is loaded by existing InterMine data transformers.  Other data is transformed by further scripts into an item XML format that can be directly loaded into InterMine.  The scripts are as follows
 
+* [[selectGenomes.pl]] - selects genomes for which we want data in all other steps from NCBI refseq summary info.
 * [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
 * writeSynbioMineProjectXML.pl - creates InterMine project XML entries from downloaded Genbank data.
 * eggNog/fetchEggNogData.py - fetches and filters EggNOG data files required by eggNog2ItemsXML.pl
