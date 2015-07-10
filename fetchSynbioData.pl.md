@@ -12,9 +12,7 @@
 
 # Actions
 
-* Assembly summary information from NCBI (ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
-  * Format is ...\<tax-id>\t\<species-tax-id>\t\<organism-name>...\<assembly-level>...
-  * Select entries where organism names match "Bacillus", "Escherichia" and "Geobacillus".
+* Loads assembly summary information from <data>/genbank/current/synbiomine_selected_assembly_summary_refseq.txt as constructed by selectGenomes.pl.
   * Construct information later used for downloading individual organism files.
 * Map of taxon IDs to GO annotations from the EBI (GO/goa/proteomes/proteome2taxid).
   * Format is \<taxon-name>\t\<taxon-id>\t\<go-annotation-filename>
@@ -35,7 +33,6 @@
 # Outputs
 
 * genbank/
-  * Assembly summary file (assembly_summary_refseq.txt).  Used to select organisms.
   * NCBI assembly directories with \<assembly-id>_\<assembly_name> format containing assembly report (*_assembly_report.txt), FASTA (*.fna) and GFF (*.gff) files
 * go-annotation/
   * Map of NCBI taxon IDs to GO annotation filenames (proteome2taxid).
