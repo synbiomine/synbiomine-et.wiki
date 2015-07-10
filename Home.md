@@ -3,7 +3,7 @@ This repository contains scripts used by synbiomine.org to download data from va
 * [[selectGenomes.pl]] - selects genomes for which we want data in all other steps from NCBI refseq summary info.
 * [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
 * writeSynbioMineProjectXML.pl - creates InterMine project XML entries from downloaded Genbank data.
-* eggNog/fetchEggNogData.py - fetches and filters EggNOG data files required by eggNog2ItemsXML.pl
+* eggNog/fetchEggNogData.py - fetches and filters EggNOG data files required by eggNog2ItemsXML.pl.  The contents of fetched files never change but id_conversion.tsv, for instance, is >4G and ftp is slow.  Therefore, this script will reuse existing files if already present.
 * eggNog/eggNog2ItemsXML.pl - produces functional categories and EggNOG orthology groups.  Maps selected organism genes to these to produce InterMine items XML.  Uses data from fetchEggNogData.py
 * kegg/[[kegg_org_pathway_doc.pl]] - Creates tab delimited <kegg-org-id>_gene_map.tab files
 * kegg/[[kegg_path2react_items.pl]] - Creates InterMine XML to represent generic mappings of reactions to all pathways.
