@@ -26,4 +26,4 @@
 
 # Notes
 
-* I'm not yet sure where the original InterMine items XML is coming from for this script.
+* The model file comes from etc/intermine_model.xml
