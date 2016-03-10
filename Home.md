@@ -15,7 +15,7 @@ This repository contains scripts used by synbiomine.org to download data from va
 * [[kegg_path2react_items.pl]] - Creates InterMine XML to represent generic mappings of reactions to all pathways.
 * writeKeggPathProjectXML.pl - Generate and optionally insert a kegg-pathway source entry into an InterMine project XML.
 
-## orthod/ ##
+## orthodb/ ##
 * writeOrthoDbProjectXML.pl - Generate and optionally insert an orthdb source entry into an InterMine project XML.
 
 ## promoters/ ##
