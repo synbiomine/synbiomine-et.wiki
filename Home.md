@@ -1,9 +1,9 @@
 This repository contains scripts used by synbiomine.org to download data from various genetic databases.  Some of this is loaded by existing InterMine data transformers.  Other data is transformed by further scripts into an item XML format that can be directly loaded into InterMine.  The scripts are as follows
 
-* createNewDatasetStructure.py - creates a new dataset structure to be populated by the other scripts.
-* [[selectGenomes.pl]] - selects genomes for which we want data in all other steps from NCBI refseq summary info.
-* [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
-* writeSynbioMineProjectXML.pl - creates InterMine project XML entries from downloaded Genbank data.
+* infra/createNewDatasetStructure.py - creates a new dataset structure to be populated by the other scripts.
+* infra/[[selectGenomes.pl]] - selects genomes for which we want data in all other steps from NCBI refseq summary info.
+* infra/[[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
+* infra/writeSynbioMineProjectXML.pl - creates InterMine project XML entries from downloaded Genbank data.
 * eggNog/fetchEggNogData.py - fetches and filters EggNOG data files required by eggNog2ItemsXML.pl.  The contents of fetched files never change but id_conversion.tsv, for instance, is >4G and ftp is slow.  Therefore, this script will reuse existing files if already present.
 * eggNog/eggNog2ItemsXML.pl - produces functional categories and EggNOG orthology groups.  Maps selected organism genes to these to produce InterMine items XML.  Uses data from fetchEggNogData.py
 * kegg/[[kegg_org_pathway_doc.pl]] - Creates tab delimited <kegg-org-id>_gene_map.tab files
