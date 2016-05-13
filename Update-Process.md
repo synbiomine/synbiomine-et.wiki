@@ -1,0 +1,1 @@
+  ./createNewDatasetStructure.py etc/project.xml.template data
