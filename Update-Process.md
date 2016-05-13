@@ -1,1 +1,1 @@
-  ./createNewDatasetStructure.py etc/project.xml.template data
+    ./infra/createNewDatasetStructure.py etc/project.xml.template data
