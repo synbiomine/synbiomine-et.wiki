@@ -1,2 +1,2 @@
-    ./infra/createNewDatasetStructure.py etc/project.xml.template $DATA_PATH
+    ./infra/createNewDatasetStructure.py etc/project.xml.template $DATAREPO_PATH
     ./infra/selectGenomes.pl -p etc/pre_selected_genomes.txt $DATASET_PATH
