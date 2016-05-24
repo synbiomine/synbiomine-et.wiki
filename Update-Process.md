@@ -2,3 +2,5 @@
     ./infra/selectGenomes.pl -p etc/pre_selected_genomes.txt $DATASET_PATH
     ./infra/fetchSynbioData.pl $DATASET_PATH
     ./infra/writeSynbioMineProjectXML_v2.pl $DATASET_PATH
+    ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
+    ./eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
