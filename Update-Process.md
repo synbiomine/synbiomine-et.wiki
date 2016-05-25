@@ -4,3 +4,4 @@
     ./infra/writeSynbioMineProjectXML_v2.pl $DATASET_PATH
     ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
     ./eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
+    ./writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
