@@ -5,3 +5,4 @@
     ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
     ./eggnog/eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
+    ./uniprot/writeUniprotProjectXml.py $DATASET_PATH
