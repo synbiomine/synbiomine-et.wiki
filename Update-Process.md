@@ -29,5 +29,7 @@
 
     ./goa/writeGoaProjectXml.py $DATASET_PATH
 
+    ./biogrid/writeBiogridProjectXml.py $DATASET_PATH
+
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
     ./pubmed/writePubMedProjectXml,py $DATASET_PATH $PUBMED_GENE2PUBMED_PATH
