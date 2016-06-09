@@ -34,4 +34,7 @@
     ./reactome/writeReactomeProjectXml.py $DATASET_PATH
 
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
+
+    ./path2model/writePath2ModelProjectXml.py $DATASET_PATH
+
     ./pubmed/writePubMedProjectXml,py $DATASET_PATH $PUBMED_GENE2PUBMED_PATH
