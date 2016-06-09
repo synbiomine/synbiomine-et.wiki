@@ -17,8 +17,11 @@
     ./eggnog/eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
     ./eggNog/writeEggNogProjectXml.py $DATASET_PATH
 
-    # todo: script to copy promoters data from previous dataset, we don't need to regenerate
+    # todo: script to copy data from previous dataset, we don't need to regenerate
     ./promoters/writePromotersProjectXml.py $DATASET_PATH
+
+    # todo: script to copy data from previous dataset, we don't need to regenerate
+    ./geo/writeGeoProjectXml.py $DATASET_PATH
 
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
     ./pubmed/writePubMedProjectXml,py $DATASET_PATH $PUBMED_GENE2PUBMED_PATH
