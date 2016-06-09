@@ -8,6 +8,10 @@
 * fetchEggNogData.py - fetches and filters EggNOG data files required by eggNog2ItemsXML.pl.  The contents of fetched files never change but id_conversion.tsv, for instance, is >4G and ftp is slow.  Therefore, this script will reuse existing files if already present.
 * eggNog2ItemsXML.pl - produces functional categories and EggNOG orthology groups.  Maps selected organism genes to these to produce InterMine items XML.  Uses data from fetchEggNogData.py
 
+## geo/ ##
+* [[expression_GEO.pl]] - Processes Gene Expression Omnibus (GEO) series data into a form digestible by geo_expression_2itemsXML.pl.  At this point, whole-genome analysis sets of Bacillus subtilis subsp. 168 (Nicolas et al. (2012), PMID: 22383849) and E Coli K-12 (Faith et al. (2007), PMID: 17214507).
+* geo_expression_2itemsXML.pl - Converts data from expression_GEO.pl into InterMine items XML loading form.
+
 ## kegg/ ##
 * [[kegg_org_pathway_doc.pl]] - Creates tab delimited <kegg-org-id>_gene_map.tab files
 * [[kegg_path2react_items.pl]] - Creates InterMine XML to represent generic mappings of reactions to all pathways.
@@ -27,6 +31,4 @@
 * uniprot/writeUniprotProjectXML.pl - Generate and optionally insert uniprot, uniprot-fasta and uniprot-keywords entries into an InterMine project XML file.
 
 ## / ##
-* [[expression_GEO.pl]] - Processes Gene Expression Omnibus (GEO) series data into a form digestible by geo_expression_2itemsXML.pl.  At this point, whole-genome analysis sets of Bacillus subtilis subsp. 168 (Nicolas et al. (2012), PMID: 22383849) and E Coli K-12 (Faith et al. (2007), PMID: 17214507).
-* geo_expression_2itemsXML.pl - Converts data from expression_GEO.pl into InterMine items XML loading form.
 * [[path2model_itemsXML.pl]] - Transforms whole genome analysis files from the Path2Models project into InterMine items XML.
