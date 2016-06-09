@@ -9,9 +9,9 @@
     ./ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $DATASET_PATH
     ./ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $DATASET_PATH
     ./ecocyc/writeEcocycProjectXml.py $DATASET_PATH
+    ./uniprot/writeUniprotProjectXml.py $DATASET_PATH
     ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
     ./eggnog/eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
     ./eggNog/writeEggNogProjectXml.py $DATASET_PATH
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
-    ./uniprot/writeUniprotProjectXml.py $DATASET_PATH
     ./pubmed/writePubMedProjectXml,py $DATASET_PATH $PUBMED_GENE2PUBMED_PATH
