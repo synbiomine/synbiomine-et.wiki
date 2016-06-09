@@ -7,7 +7,7 @@
     # from Ecocyc for E coli K-12 MG1655. Unfortunately, these are only available 
     # under a license, though the data is redistributable.
     ./ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $DATASET_PATH
-    ./ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $ECOCYC_DATA_PATH $DATASET_PATH
+    ./ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $DATASET_PATH
     ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
     ./eggnog/eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
     ./eggNog/writeEggNogProjectXml.py $DATASET_PATH
