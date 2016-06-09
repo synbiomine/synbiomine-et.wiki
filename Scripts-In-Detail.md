@@ -20,6 +20,9 @@
 ## orthodb/ ##
 * writeOrthoDbProjectXML.pl - Generate and optionally insert an orthdb source entry into an InterMine project XML.
 
+## path2model/ ##
+* [[path2model_itemsXML.pl]] - Transforms whole genome analysis files from the Path2Models project into InterMine items XML.
+
 ## promoters/ ##
 * [[nicolasExpr_toItemsXML.pl]] - Converts data on promoter sequences, operons and transcription factors from Table S4 in the Nicolas et al. (2012) publication to items XML.
 * [[dbtbs2itemsXML.pl]] - Transforms privately provided dbtbs.xml file from dbtbs.hgc.jp into InterMine items XML.
@@ -29,6 +32,3 @@
 
 ## uniprot/ ##
 * uniprot/writeUniprotProjectXML.pl - Generate and optionally insert uniprot, uniprot-fasta and uniprot-keywords entries into an InterMine project XML file.
-
-## / ##
-* [[path2model_itemsXML.pl]] - Transforms whole genome analysis files from the Path2Models project into InterMine items XML.
