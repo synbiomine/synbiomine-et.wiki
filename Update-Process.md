@@ -35,6 +35,7 @@
 
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
 
+    # todo: script to copy data from previous dataset, we don't need to regenerate
     ./path2model/writePath2ModelProjectXml.py $DATASET_PATH
 
     ./pubmed/writePubMedProjectXml.py $DATASET_PATH $PUBMED_DATA_PATH
