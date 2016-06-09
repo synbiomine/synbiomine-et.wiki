@@ -3,13 +3,16 @@
     ./infra/selectGenomes.pl -p etc/pre_selected_genomes.txt $DATASET_PATH
     ./infra/fetchSynbioData.pl $DATASET_PATH
     ./infra/writeSynbioMineProjectXml.pl $DATASET_PATH
+
     # ecocyc_pathways_flat_files_2itemsXML.py needs files pathways.dat and pathways.col 
     # from Ecocyc for E coli K-12 MG1655. Unfortunately, these are only available 
     # under a license, though the data is redistributable.
     ./ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $DATASET_PATH
     ./ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $DATASET_PATH
     ./ecocyc/writeEcocycProjectXml.py $DATASET_PATH
+
     ./uniprot/writeUniprotProjectXml.py $DATASET_PATH
+
     ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
     ./eggnog/eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
     ./eggNog/writeEggNogProjectXml.py $DATASET_PATH
