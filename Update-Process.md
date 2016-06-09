@@ -25,5 +25,7 @@
 
     ./interpro/writeInterProProjectXml.py $DATASET_PATH
 
+    ./go/writeGoProjectXml.py $DATASET_PATH
+
     ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
     ./pubmed/writePubMedProjectXml,py $DATASET_PATH $PUBMED_GENE2PUBMED_PATH
