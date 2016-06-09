@@ -37,4 +37,4 @@
 
     ./path2model/writePath2ModelProjectXml.py $DATASET_PATH
 
-    ./pubmed/writePubMedProjectXml,py $DATASET_PATH $PUBMED_GENE2PUBMED_PATH
+    ./pubmed/writePubMedProjectXml.py $DATASET_PATH $PUBMED_DATA_PATH
