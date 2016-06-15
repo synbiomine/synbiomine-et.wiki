@@ -41,3 +41,5 @@
     ./pubmed/writePubMedProjectXml.py $DATASET_PATH $PUBMED_DATA_PATH
 
     ./entrez/writeEntrezOrganismProjectXml.py $DATASET_PATH
+
+    ./infra/adoptDataset.py $DATASET_PATH $MINE_PATH
