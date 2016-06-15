@@ -1,5 +1,5 @@
 ## infra/ ##
-* createNewDatasetStructure.py - creates a new dataset structure to be populated by the other scripts.
+* createDataset.py - creates a new dataset structure to be populated by the other scripts.
 * [[selectGenomes.pl]] - selects genomes for which we want data in all other steps from NCBI refseq summary info.
 * [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
 * writeSynbioMineProjectXml.pl - creates InterMine project XML entries from downloaded Genbank data.
