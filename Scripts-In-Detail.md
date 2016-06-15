@@ -3,6 +3,7 @@
 * [[selectGenomes.pl]] - selects genomes for which we want data in all other steps from NCBI refseq summary info.
 * [[fetchSynbioData.pl]] - downloads data from various sources and produces some summary files.
 * writeSynbioMineProjectXml.pl - creates InterMine project XML entries from downloaded Genbank data.
+* adoptDataset.py - adopts given dataset for loading by copying project.xml and adjusting symlinks
 
 ## eggNog/ ##
 * fetchEggNogData.py - fetches and filters EggNOG data files required by eggNog2ItemsXML.pl.  The contents of fetched files never change but id_conversion.tsv, for instance, is >4G and ftp is slow.  Therefore, this script will reuse existing files if already present.
