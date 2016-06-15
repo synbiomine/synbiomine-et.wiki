@@ -1,4 +1,4 @@
-    ./infra/createNewDatasetStructure.py etc/project.xml.template etc/genomic_model.xml \ 
+    ./infra/createDataset.py etc/project.xml.template etc/genomic_model.xml \ 
         $DATASET_PATH
     ./infra/selectGenomes.pl -p etc/pre_selected_genomes.txt $DATASET_PATH
     ./infra/fetchSynbioData.pl $DATASET_PATH
