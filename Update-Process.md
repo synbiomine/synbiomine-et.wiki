@@ -29,6 +29,7 @@
 
     ./goa/writeGoaProjectXml.py $DATASET_PATH
 
+    # TODO: Write script to download and unpack relevant biogrid files
     ./biogrid/writeBiogridProjectXml.py $DATASET_PATH
 
     ./reactome/writeReactomeProjectXml.py $DATASET_PATH
