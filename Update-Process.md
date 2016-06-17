@@ -1,6 +1,8 @@
     ./infra/createDataset.py etc/project.xml.template etc/genomic_model.xml \ 
         $DATASET_PATH
     ./infra/selectGenomes.pl -p etc/pre_selected_genomes.txt $DATASET_PATH
+
+    # TODO: Put proteome2taxid somewhere other than goa/ to stop InterMine trying to load it as a go annotation file
     ./infra/fetchSynbioData.pl $DATASET_PATH
     ./infra/writeSynbioMineProjectXml.pl $DATASET_PATH
 
