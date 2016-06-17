@@ -14,7 +14,7 @@
     ./uniprot/writeUniprotProjectXml.py $DATASET_PATH
 
     ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
-    ./eggnog/eggNog-v4p5-2ItemsXML.py $IM_GENOMIC_MODEL_PATH $DATASET_PATH
+    ./eggnog/eggNog-v4p5-2ItemsXML.py $DATASET_PATH
     ./eggNog/writeEggNogProjectXml.py $DATASET_PATH
 
     # todo: script to copy data from previous dataset, we don't need to regenerate
