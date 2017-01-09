@@ -14,40 +14,40 @@
     # from Ecocyc for E coli K-12 MG1655. Unfortunately, these are only available 
     # under a license, though the data itself redistributable.  Therefore, you need to
     # first obtain these and put them at $ECOCYC_DATA_PATH
-    ./ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $DATASET_PATH
-    ./ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $DATASET_PATH
-    ./ecocyc/writeEcocycProjectXml.py $DATASET_PATH
+    ./sources/ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $DATASET_PATH
+    ./sources/ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $DATASET_PATH
+    ./sources/ecocyc/writeEcocycProjectXml.py $DATASET_PATH
 
-    ./uniprot/writeUniprotProjectXml.py $DATASET_PATH
+    ./sources/uniprot/writeUniprotProjectXml.py $DATASET_PATH
 
-    ./eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
-    ./eggnog/eggNog-v4p5-2ItemsXML.py $DATASET_PATH
-    ./eggNog/writeEggNogProjectXml.py $DATASET_PATH
-
-    # todo: script to copy data from previous dataset, we don't need to regenerate
-    ./promoters/writePromotersProjectXml.py $DATASET_PATH
+    ./sources/eggnog/fetchEggNogData-v4p5.py $DATASET_PATH
+    ./sources/eggnog/eggNog-v4p5-2ItemsXML.py $DATASET_PATH
+    ./sources/eggNog/writeEggNogProjectXml.py $DATASET_PATH
 
     # todo: script to copy data from previous dataset, we don't need to regenerate
-    ./geo/writeGeoProjectXml.py $DATASET_PATH
+    ./sources/promoters/writePromotersProjectXml.py $DATASET_PATH
 
-    ./interpro/writeInterProProjectXml.py $DATASET_PATH
+    # todo: script to copy data from previous dataset, we don't need to regenerate
+    ./sources/geo/writeGeoProjectXml.py $DATASET_PATH
 
-    ./go/writeGoProjectXml.py $DATASET_PATH
+    ./sources/interpro/writeInterProProjectXml.py $DATASET_PATH
 
-    ./goa/writeGoaProjectXml.py $DATASET_PATH
+    ./sources/go/writeGoProjectXml.py $DATASET_PATH
+
+    ./sources/goa/writeGoaProjectXml.py $DATASET_PATH
 
     # TODO: Write script to download and unpack relevant biogrid files
-    ./biogrid/writeBiogridProjectXml.py $DATASET_PATH
+    ./sources/biogrid/writeBiogridProjectXml.py $DATASET_PATH
 
-    ./reactome/writeReactomeProjectXml.py $DATASET_PATH
+    ./sources/reactome/writeReactomeProjectXml.py $DATASET_PATH
 
-    ./orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
+    ./sources/orthodb/writeOrthoDbProjectXml.py $DATASET_PATH $ORTHDB_DATA_PATH
 
     # todo: script to copy data from previous dataset, we don't need to regenerate
-    ./path2model/writePath2ModelProjectXml.py $DATASET_PATH
+    ./sources/path2model/writePath2ModelProjectXml.py $DATASET_PATH
 
-    ./pubmed/writePubMedProjectXml.py $DATASET_PATH $PUBMED_DATA_PATH
+    ./sources/pubmed/writePubMedProjectXml.py $DATASET_PATH $PUBMED_DATA_PATH
 
-    ./entrez/writeEntrezOrganismProjectXml.py $DATASET_PATH
+    ./sources/entrez/writeEntrezOrganismProjectXml.py $DATASET_PATH
 
-    ./infra/adoptDataset.py $DATASET_PATH $MINE_PATH
+    ./sources/infra/adoptDataset.py $DATASET_PATH $MINE_PATH
