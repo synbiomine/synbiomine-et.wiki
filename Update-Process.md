@@ -37,6 +37,8 @@
     ./sources/goa/writeGoaProjectXml.py $COLLECTION_PATH
 
     # TODO: Write script to download and unpack relevant biogrid files
+    # At the moment, need to go to https://thebiogrid.org/download.php and extract
+    # the Bacillus_subtilis_168 and Escherichia_coli_K12_MG1655 psi25 ones manually
     ./sources/biogrid/writeBiogridProjectXml.py $COLLECTION_PATH
 
     ./sources/reactome/writeReactomeProjectXml.py $COLLECTION_PATH
