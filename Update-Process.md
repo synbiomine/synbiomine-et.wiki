@@ -1,4 +1,5 @@
     DATASET_PATH=/where/you/want/to/build/the/new/dataset
+    ECOCYC_DATA_PATH=/separately/obtained/ecocyc/data
 
     ./infra/createDataset.py etc/project.xml.template etc/genomic_model.xml \ 
         $DATASET_PATH
@@ -11,7 +12,8 @@
 
     # ecocyc_pathways_flat_files_2itemsXML.py needs files pathways.dat and pathways.col 
     # from Ecocyc for E coli K-12 MG1655. Unfortunately, these are only available 
-    # under a license, though the data is redistributable.
+    # under a license, though the data itself redistributable.  Therefore, you need to
+    # first obtain these and put them at $ECOCYC_DATA_PATH
     ./ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $DATASET_PATH
     ./ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $DATASET_PATH
     ./ecocyc/writeEcocycProjectXml.py $DATASET_PATH
