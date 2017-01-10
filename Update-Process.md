@@ -52,4 +52,4 @@
 
     ./sources/entrez/writeEntrezOrganismProjectXml.py $COLLECTION_PATH
 
-    ./sources/infra/adoptDataset.py $COLLECTION_PATH $MINE_PATH
+    ./infra/adoptDataset.py $COLLECTION_PATH $MINE_PATH
