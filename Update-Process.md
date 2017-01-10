@@ -1,7 +1,7 @@
     COLLECTION_PATH=/where/you/want/to/build/the/new/dataset/collection
     ECOCYC_DATA_PATH=/separately/obtained/ecocyc/data
 
-    ./infra/createDataset.py etc/project.xml.template etc/genomic_model.xml \ 
+    ./infra/createCollection.py etc/project.xml.template etc/genomic_model.xml \ 
         $COLLECTION_PATH
     ./infra/selectGenomes.pl -p etc/pre_selected_genomes.txt $COLLECTION_PATH
 
@@ -52,4 +52,4 @@
 
     ./sources/entrez/writeEntrezOrganismProjectXml.py $COLLECTION_PATH
 
-    ./infra/adoptDataset.py $COLLECTION_PATH $MINE_PATH
+    ./infra/adoptCollection.py $COLLECTION_PATH $MINE_PATH
