@@ -48,7 +48,7 @@
     # todo: script to copy data from previous dataset, we don't need to regenerate
     ./sources/path2model/writePath2ModelProjectXml.py $COLLECTION_PATH
 
-    ./sources/pubmed/writePubMedProjectXml.py $COLLECTION_PATH $PUBMED_DATA_PATH
+    ./sources/pubmed/writePubMedProjectXml.py $COLLECTION_PATH
 
     ./sources/entrez/writeEntrezOrganismProjectXml.py $COLLECTION_PATH
 
