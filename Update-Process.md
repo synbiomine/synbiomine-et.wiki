@@ -43,7 +43,7 @@
 
     ./sources/reactome/writeReactomeProjectXml.py $COLLECTION_PATH
 
-    ./sources/orthodb/writeOrthoDbProjectXml.py $COLLECTION_PATH $ORTHDB_DATA_PATH
+    ./sources/orthodb/writeOrthoDbProjectXml.py $COLLECTION_PATH
 
     # todo: script to copy data from previous dataset, we don't need to regenerate
     ./sources/path2model/writePath2ModelProjectXml.py $COLLECTION_PATH
