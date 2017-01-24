@@ -16,6 +16,8 @@
     ./sources/ecocyc/fetchEcocycData.py $ECOCYC_DATA_PATH $COLLECTION_PATH
     ./sources/ecocyc/ecocyc_pathways_flat_files_2itemsXML.py $COLLECTION_PATH
 
+    ./sources/uniprot/fetchUniprotData.py $COLLECTION_PATH
+
     ./sources/eggnog/fetchEggNogData-v4p5.py $COLLECTION_PATH
     ./sources/eggnog/eggNog-v4p5-2ItemsXML.py $COLLECTION_PATH
 
