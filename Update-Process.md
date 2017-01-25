@@ -9,6 +9,8 @@
     # to stop InterMine trying to load it as a go annotation file
     ./infra/fetchSynbioData.pl $COLLECTION_PATH
 
+    ./sources/go/fetchGoData.py $COLLECTION_PATH
+
     # ecocyc_pathways_flat_files_2itemsXML.py needs files pathways.dat and pathways.col 
     # from Ecocyc for E coli K-12 MG1655. Unfortunately, these are only available 
     # under a license, though the data itself redistributable.  Therefore, you need to
